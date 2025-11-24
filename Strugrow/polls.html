@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StruGrow - Community Polls</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="search.js"></script>
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="icon"><h2 class="logo">StruGrow</h2></div>
+            <div class="menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="polls.html">Community</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="Discover.html">Discover</a></li>
+                </ul>
+            </div>
+            <div class="search">
+                <input class="srch" type="search" placeholder="Type to search">
+                <button class="btn">Search</button>
+            </div>
+        </div>
+
+        <div class="forum-content">
+            <h1>Community Polls</h1>
+
+            <div class="forum-box">
+                <h3>What should we improve in the town square?</h3>
+                <label><input type="radio" name="poll1"> More trees and green spaces</label><br>
+                <label><input type="radio" name="poll1"> Better lighting</label><br>
+                <label><input type="radio" name="poll1"> Public art installations</label><br>
+                <button onclick="alert('Vote submitted!')">Vote</button>
+                <div class="results">Results will appear here after voting.</div>
+            </div>
+
+            <div class="forum-box">
+                <h3>Should we organize more public workshops?</h3>
+                <label><input type="radio" name="poll2"> Yes</label><br>
+                <label><input type="radio" name="poll2"> No</label><br>
+                <button onclick="alert('Vote submitted!')">Vote</button>
+                <div class="results">Thanks for voting!</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+<footer id="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 StruGrow. All rights reserved.</p>
+            <p>Created to connect and empower the Struga community.</p>
+        </div>
+    </footer>
+</body>
+</html>
